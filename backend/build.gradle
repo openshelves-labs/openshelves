@@ -5,7 +5,7 @@ plugins {
 
     // Build tools
     id 'io.github.ben-manes.versions' version '0.67.0'
-    id 'com.gorylenko.gradle-git-properties' version '4.0.1'
+    id 'com.gorylenko.gradle-git-properties' version '4.0.2'
 
     // IDEs
     id 'idea'
@@ -103,7 +103,7 @@ dependencyManagement {
     imports {
         mavenBom 'org.springframework.boot:spring-boot-dependencies:4.2.0'
         mavenBom 'org.springframework.cloud:spring-cloud-dependencies:2026.0.0'
-        mavenBom 'org.springdoc:springdoc-openapi-bom:3.2.1'
+        mavenBom 'org.springdoc:springdoc-openapi-bom:3.3.0'
         mavenBom 'com.squareup.okhttp3:okhttp-bom:5.5.1'
         mavenBom 'io.github.resilience4j:resilience4j-bom:2.4.0'
         mavenBom 'org.testcontainers:testcontainers-bom:2.0.5'

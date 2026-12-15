@@ -14,7 +14,7 @@
   "dependencies": {
     "@fontsource-variable/dm-sans": "^5.3.1",
     "@fontsource-variable/literata": "^5.3.1",
-    "material-symbols": "^0.50.0",
+    "material-symbols": "^0.51.0",
     "next": "16.5.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"

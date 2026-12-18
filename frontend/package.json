@@ -20,7 +20,7 @@
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4",
+    "@tailwindcss/turbopack": "^4",
     "@types/node": "^26",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
@@ -28,9 +28,5 @@
     "eslint-config-next": "16.5.3",
     "tailwindcss": "^4",
     "typescript": "^6"
-  },
-  "overrides": {
-    "@types/react": "19.3.4",
-    "@types/react-dom": "19.3.0"
   }
 }
